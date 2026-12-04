@@ -30,3 +30,6 @@ yarn-error.log*
 
 # Local notes (hidden folder)
 .docs/
+
+# macOS
+.DS_Store
